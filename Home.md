@@ -1,3 +1,3 @@
 Welcome to the house wiki!
 
-[[ел. инсталация|electircity notes]]
+[[ел. инсталация|electricity notes]]
